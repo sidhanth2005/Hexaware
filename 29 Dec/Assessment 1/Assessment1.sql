@@ -107,6 +107,18 @@ WHERE CourseId = 1
 ORDER BY Marks DESC, StudentId;
 GO
 
+-- SQL course ranking
+-- Student   Marks   RowNum   RankNum   DenseRankNum
+-- Asha       95       1        1          1
+-- Bilal      90       2        2          2
+-- Diya       90       3        2          2
+-- Kabir      80       4        4          3
+-- Meera      80       5        4          3
+-- Ravi       75       6        6          4
+--
+-- Kabir's RANK is 4 and DENSE_RANK is 3 because RANK skips
+-- rank numbers after a tie, while DENSE_RANK does not.
+
 -- Q5.1
 SELECT
     S.StudentName,
